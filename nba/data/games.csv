@@ -1,15 +1,15 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
-401910046,2026-11-28,5:00 PM ET,Orlando Magic,Washington Wizards,,6.5,218.5
-401910047,2026-11-28,6:00 PM ET,Brooklyn Nets,Charlotte Hornets,,-6.5,212.5
-401910048,2026-11-28,8:00 PM ET,Indiana Pacers,Chicago Bulls,,1.5,231.5
-401910049,2026-11-28,8:00 PM ET,Oklahoma City Thunder,Milwaukee Bucks,,12.5,222.5
-401910050,2026-11-28,8:30 PM ET,Philadelphia 76ers,Houston Rockets,,-13.5,219.5
-401910054,2026-11-29,3:30 PM ET,Miami Heat,Cleveland Cavaliers,,,
-401910051,2026-11-29,4:00 PM ET,Los Angeles Lakers,Memphis Grizzlies,,,
-401910052,2026-11-29,4:00 PM ET,Boston Celtics,San Antonio Spurs,,,
+401910046,2026-11-28,5:00 PM ET,Orlando Magic,Washington Wizards,,,
+401910047,2026-11-28,6:00 PM ET,Brooklyn Nets,Charlotte Hornets,,,
+401910048,2026-11-28,8:00 PM ET,Indiana Pacers,Chicago Bulls,,2.5,231.5
+401910049,2026-11-28,8:00 PM ET,Oklahoma City Thunder,Milwaukee Bucks,,13.5,222.5
+401910050,2026-11-28,8:30 PM ET,Philadelphia 76ers,Houston Rockets,,-13.5,220.5
+401910054,2026-11-29,3:30 PM ET,Miami Heat,Cleveland Cavaliers,,-1.5,239.5
+401910051,2026-11-29,4:00 PM ET,Los Angeles Lakers,Memphis Grizzlies,,3.5,229.5
+401910052,2026-11-29,4:00 PM ET,Boston Celtics,San Antonio Spurs,,-5.5,211.5
 401910053,2026-11-29,5:00 PM ET,Phoenix Suns,Utah Jazz,,,
 401910055,2026-11-29,6:00 PM ET,Orlando Magic,Detroit Pistons,,,
-401910056,2026-11-29,6:00 PM ET,Atlanta Hawks,New York Knicks,,,
+401910056,2026-11-29,6:00 PM ET,Atlanta Hawks,New York Knicks,,-7.5,218.5
 401910057,2026-11-29,6:00 PM ET,Denver Nuggets,Toronto Raptors,,,
 401910058,2026-11-29,6:00 PM ET,New Orleans Pelicans,Portland Trail Blazers,,,
 401910059,2026-11-29,8:30 PM ET,LA Clippers,Golden State Warriors,,,
