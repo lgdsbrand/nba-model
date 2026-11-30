@@ -6779,7 +6779,7 @@
  "401910059": {
   "away_pts": 107.9,
   "away_win": 0.2929,
-  "book_home_win": 0.5829926410466066,
+  "book_home_win": 0.5823742190069057,
   "fair_ml_away": 241,
   "fair_ml_home": -241,
   "fair_spread": -5.6,
@@ -6787,9 +6787,9 @@
   "home_pts": 113.5,
   "home_win": 0.7071,
   "line": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "ml_away": 130.0,
-   "ml_home": -155.0,
+   "ml_home": -154.0,
    "open_ml_away": 121.0,
    "open_ml_home": -144.0,
    "open_spread": -2.5,
@@ -6801,7 +6801,7 @@
    "total": 215.5,
    "under_price": -107.0
   },
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910060": {
   "away_pts": 119.8,
@@ -6814,7 +6814,7 @@
   "home_pts": 103.9,
   "home_win": 0.068,
   "line": {
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "ml_away": -380.0,
    "ml_home": 301.0,
    "open_ml_away": -356.0,
@@ -6825,10 +6825,10 @@
    "spread": 9.5,
    "spread_away_price": -108.0,
    "spread_home_price": -112.0,
-   "total": 219.5,
+   "total": 220.5,
    "under_price": -110.0
   },
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910061": {
   "away_pts": 111.5,
@@ -6840,7 +6840,7 @@
   "home_pts": 108.2,
   "home_win": 0.3744,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910062": {
   "away_pts": 110.6,
@@ -6852,7 +6852,7 @@
   "home_pts": 113.2,
   "home_win": 0.5989,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910063": {
   "away_pts": 118.3,
@@ -6864,7 +6864,7 @@
   "home_pts": 111.4,
   "home_win": 0.2539,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910064": {
   "away_pts": 110.4,
@@ -6876,7 +6876,7 @@
   "home_pts": 114.9,
   "home_win": 0.6688,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910065": {
   "away_pts": 105.6,
@@ -6888,7 +6888,7 @@
   "home_pts": 104.6,
   "home_win": 0.4602,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910066": {
   "away_pts": 119.2,
@@ -6900,7 +6900,7 @@
   "home_pts": 103.9,
   "home_win": 0.0743,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910067": {
   "away_pts": 116.6,
@@ -6912,7 +6912,7 @@
   "home_pts": 113.9,
   "home_win": 0.3938,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910068": {
   "away_pts": 113.9,
@@ -6924,7 +6924,7 @@
   "home_pts": 118.7,
   "home_win": 0.6806,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910069": {
   "away_pts": 116.5,
@@ -6936,7 +6936,7 @@
   "home_pts": 112.1,
   "home_win": 0.3348,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910070": {
   "away_pts": 111.4,
@@ -6948,7 +6948,7 @@
   "home_pts": 113.7,
   "home_win": 0.5869,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910071": {
   "away_pts": 113.9,
@@ -6960,7 +6960,7 @@
   "home_pts": 107.5,
   "home_win": 0.2643,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910072": {
   "away_pts": 108.7,
@@ -6972,7 +6972,7 @@
   "home_pts": 119.1,
   "home_win": 0.8396,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910073": {
   "away_pts": 109.7,
@@ -6984,7 +6984,7 @@
   "home_pts": 117.0,
   "home_win": 0.7614,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910074": {
   "away_pts": 110.0,
@@ -6996,7 +6996,7 @@
   "home_pts": 110.7,
   "home_win": 0.5278,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  },
  "401910075": {
   "away_pts": 106.7,
@@ -7008,6 +7008,6 @@
   "home_pts": 112.2,
   "home_win": 0.7043,
   "line": null,
-  "made_at": "2026-11-29T21:43Z"
+  "made_at": "2026-11-30T00:20Z"
  }
 }
