@@ -653,3 +653,7 @@ event_id,date,season_type,team,opp,home,pts,opp_pts,min,fgm,fga,tpm,tpa,ftm,fta,
 401909450,2026-12-04,2,Philadelphia 76ers,Atlanta Hawks,0,98,107,241,33,85,10,33,22,25,7,25,25,10,7,8,18,1.5,226.5
 401909451,2026-12-04,2,Dallas Mavericks,San Antonio Spurs,1,122,129,239,45,97,13,43,19,22,15,35,30,4,2,9,24,8.5,224.5
 401909451,2026-12-04,2,San Antonio Spurs,Dallas Mavericks,0,129,122,240,47,88,12,35,23,30,7,32,28,8,7,7,17,8.5,224.5
+401909452,2026-12-05,2,Boston Celtics,Detroit Pistons,0,117,103,241,45,84,11,29,16,21,11,35,27,6,6,14,14,5.5,205.5
+401909452,2026-12-05,2,Detroit Pistons,Boston Celtics,1,103,117,241,40,87,13,33,10,14,8,23,24,12,5,9,24,5.5,205.5
+401909453,2026-12-05,2,Memphis Grizzlies,Portland Trail Blazers,0,102,88,242,39,86,11,30,13,16,11,48,21,5,5,9,19,-3.5,222.5
+401909453,2026-12-05,2,Portland Trail Blazers,Memphis Grizzlies,1,88,102,238,34,94,15,47,5,14,13,31,19,4,2,9,14,-3.5,222.5
