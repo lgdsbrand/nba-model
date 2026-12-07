@@ -1,10 +1,10 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
 401937096,2026-12-06,3:30 PM ET,Phoenix Suns,Houston Rockets,,,
-401937097,2026-12-06,5:00 PM ET,Milwaukee Bucks,Utah Jazz,,-2.5,230.5
-401937098,2026-12-06,6:00 PM ET,Orlando Magic,Cleveland Cavaliers,,-1.5,222.5
-401937099,2026-12-06,6:00 PM ET,Washington Wizards,New York Knicks,,-9.5,216.5
-401937100,2026-12-06,7:00 PM ET,LA Clippers,Minnesota Timberwolves,,-7.5,217.5
-401937101,2026-12-06,7:00 PM ET,Los Angeles Lakers,Oklahoma City Thunder,,-1.5,224.5
+401937097,2026-12-06,5:00 PM ET,Milwaukee Bucks,Utah Jazz,,,
+401937098,2026-12-06,6:00 PM ET,Orlando Magic,Cleveland Cavaliers,,,
+401937099,2026-12-06,6:00 PM ET,Washington Wizards,New York Knicks,,,
+401937100,2026-12-06,7:00 PM ET,LA Clippers,Minnesota Timberwolves,,,
+401937101,2026-12-06,7:00 PM ET,Los Angeles Lakers,Oklahoma City Thunder,,,
 401937102,2026-12-06,9:00 PM ET,Sacramento Kings,Denver Nuggets,,-14.5,230.5
 401937103,2026-12-07,7:00 PM ET,Miami Heat,Indiana Pacers,,,
 401937104,2026-12-07,7:30 PM ET,Charlotte Hornets,Toronto Raptors,,,
