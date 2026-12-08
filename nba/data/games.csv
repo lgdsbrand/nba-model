@@ -1,7 +1,7 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
-401937103,2026-12-07,7:00 PM ET,Miami Heat,Indiana Pacers,,-1.5,236.5
-401937104,2026-12-07,7:30 PM ET,Charlotte Hornets,Toronto Raptors,,-6.5,208.5
-401937105,2026-12-07,8:00 PM ET,Brooklyn Nets,Chicago Bulls,,-3.5,230.5
-401937106,2026-12-07,8:00 PM ET,Golden State Warriors,New Orleans Pelicans,,3.5,231.5
-401937079,2026-12-08,7:00 PM ET,Boston Celtics,Atlanta Hawks,,3.5,215.5
-401937080,2026-12-08,9:30 PM ET,San Antonio Spurs,Memphis Grizzlies,,7.5,221.5
+401937103,2026-12-07,7:00 PM ET,Miami Heat,Indiana Pacers,,,
+401937104,2026-12-07,7:30 PM ET,Charlotte Hornets,Toronto Raptors,,,
+401937105,2026-12-07,8:00 PM ET,Brooklyn Nets,Chicago Bulls,,,
+401937106,2026-12-07,8:00 PM ET,Golden State Warriors,New Orleans Pelicans,,,
+401937079,2026-12-08,7:00 PM ET,Boston Celtics,Atlanta Hawks,,5.5,216.5
+401937080,2026-12-08,9:30 PM ET,San Antonio Spurs,Memphis Grizzlies,,8.5,219.5
