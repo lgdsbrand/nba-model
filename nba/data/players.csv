@@ -1,8 +1,8 @@
 Player,Team,G,MP,PER,USG%
 Tyrese Maxey,Philadelphia 76ers,23,816,21.0,27.7
 Darius Acuff Jr.,Sacramento Kings,22,808,14.8,32.6
-Jalen Brunson,New York Knicks,23,800,19.2,32.7
-Davion Mitchell,Miami Heat,22,788,16.1,18.6
+Jalen Brunson,New York Knicks,23,800,19.3,32.7
+Davion Mitchell,Miami Heat,22,788,16.2,18.6
 Keyonte George,Utah Jazz,23,788,16.3,26.8
 Trae Young,Washington Wizards,23,785,17.3,22.7
 VJ Edgecombe,Philadelphia 76ers,23,784,15.3,17.9
@@ -10,124 +10,125 @@ Ayo Dosunmu,Minnesota Timberwolves,24,780,16.0,22.1
 Kyshawn George,Washington Wizards,23,779,15.3,23.2
 Nikola Jokic,Denver Nuggets,21,775,25.9,27.8
 Jaden McDaniels,Minnesota Timberwolves,23,774,17.9,20.9
+Jayson Tatum,Boston Celtics,22,766,22.3,32.9
 Devin Booker,Phoenix Suns,22,766,19.6,29.4
 Luka Doncic,Los Angeles Lakers,21,765,27.7,40.4
 Kevin Durant,Houston Rockets,23,763,19.2,23.9
 Franz Wagner,Orlando Magic,21,762,21.0,31.6
 Shai Gilgeous-Alexander,Oklahoma City Thunder,22,756,26.0,36.8
-Darryn Peterson,Utah Jazz,24,749,15.2,24.4
+Dyson Daniels,Atlanta Hawks,23,749,17.2,13.6
+Darryn Peterson,Utah Jazz,24,749,15.3,24.4
 Jabari Smith Jr.,Houston Rockets,23,748,16.3,18.1
 Jeremiah Fears,New Orleans Pelicans,24,746,13.9,25.7
 Donovan Mitchell,Cleveland Cavaliers,22,742,21.1,30.5
+Stephon Castle,San Antonio Spurs,24,741,18.3,24.9
 Ace Bailey,Utah Jazz,24,739,14.0,20.7
 Bam Adebayo,Miami Heat,22,737,21.3,21.6
 Julius Randle,Brooklyn Nets,22,737,18.3,28.3
 Jonathan Kuminga,Minnesota Timberwolves,23,734,12.8,19.6
-Jayson Tatum,Boston Celtics,21,729,21.8,33.0
-Jamal Murray,Denver Nuggets,20,727,23.1,27.1
+Jamal Murray,Denver Nuggets,20,727,23.2,27.1
+Nickeil Alexander-Walker,Atlanta Hawks,23,726,15.4,26.3
 Saddiq Bey,New Orleans Pelicans,24,726,14.7,20.5
-Cooper Flagg,Dallas Mavericks,21,720,24.6,30.4
-Amen Thompson,Houston Rockets,22,719,19.1,19.8
-Dyson Daniels,Atlanta Hawks,22,713,17.6,13.4
+Victor Wembanyama,San Antonio Spurs,23,722,36.8,37.0
+Cooper Flagg,Dallas Mavericks,21,720,24.7,30.4
+Amen Thompson,Houston Rockets,22,719,19.2,19.8
+Devin Vassell,San Antonio Spurs,23,718,13.8,16.0
+Onyeka Okongwu,Atlanta Hawks,23,715,15.2,17.7
 Toumani Camara,Portland Trail Blazers,23,713,11.2,16.0
 Darius Garland,LA Clippers,22,710,15.1,27.8
 James Harden,Cleveland Cavaliers,21,710,16.0,23.9
-Stephon Castle,San Antonio Spurs,23,709,18.2,25.0
 Michael Porter Jr.,Brooklyn Nets,21,703,16.7,24.0
 Alperen Sengun,Houston Rockets,21,701,26.4,26.8
+Cedric Coward,Memphis Grizzlies,24,699,18.2,22.6
 Yaxel Lendeborg,Golden State Warriors,22,698,16.9,26.8
 Pascal Siakam,Indiana Pacers,22,698,20.3,28.2
 Tyler Herro,Milwaukee Bucks,22,697,19.2,27.9
 Walker Kessler,Los Angeles Lakers,22,696,20.5,15.6
-Anthony Davis,Washington Wizards,20,696,25.2,29.3
-Zion Williamson,New Orleans Pelicans,21,695,23.7,24.5
-Nickeil Alexander-Walker,Atlanta Hawks,22,690,15.5,26.3
+Anthony Davis,Washington Wizards,20,696,25.3,29.3
+Zion Williamson,New Orleans Pelicans,21,695,23.8,24.5
+Derrick White,Boston Celtics,23,690,14.8,19.5
 Desmond Bane,Orlando Magic,20,690,14.2,22.7
 Daniss Jenkins,Detroit Pistons,22,689,13.6,20.4
-Victor Wembanyama,San Antonio Spurs,22,687,37.1,36.8
+Julian Champagnie,San Antonio Spurs,25,689,12.8,14.9
 Karl-Anthony Towns,New York Knicks,21,685,24.3,26.6
+Jalen Johnson,Atlanta Hawks,20,685,18.1,26.1
 De'Andre Hunter,Sacramento Kings,20,685,10.9,18.1
 Deni Avdija,Portland Trail Blazers,21,684,22.4,29.4
-Devin Vassell,San Antonio Spurs,22,683,13.4,15.9
 Ja'Kobe Walter,Toronto Raptors,22,683,10.4,15.8
+Payton Pritchard,Boston Celtics,24,679,14.1,21.3
 Naz Reid,Charlotte Hornets,21,679,12.9,27.7
 Domantas Sabonis,Sacramento Kings,21,679,20.0,18.8
-Onyeka Okongwu,Atlanta Hawks,22,678,15.0,17.5
 Wendell Carter Jr.,Orlando Magic,21,678,15.8,14.9
 Christian Braun,Denver Nuggets,20,668,14.5,15.7
-Cedric Coward,Memphis Grizzlies,23,665,18.4,22.4
 Brandin Podziemski,Golden State Warriors,20,660,15.0,19.7
-Derrick White,Boston Celtics,22,658,14.7,19.4
-Julian Champagnie,San Antonio Spurs,24,657,13.3,15.0
-AJ Dybantsa,Washington Wizards,19,654,13.9,24.6
+De'Aaron Fox,San Antonio Spurs,22,655,14.5,19.1
+Jaylen Wells,Memphis Grizzlies,25,655,12.9,15.0
+AJ Dybantsa,Washington Wizards,19,654,14.0,24.6
 Mikal Bridges,New York Knicks,23,652,11.0,16.6
 Rudy Gobert,Minnesota Timberwolves,22,652,13.2,13.6
-Giannis Antetokounmpo,Miami Heat,20,649,29.6,32.9
-Jalen Johnson,Atlanta Hawks,19,648,18.8,26.3
+Giannis Antetokounmpo,Miami Heat,20,649,29.7,32.9
 Dillon Brooks,Phoenix Suns,22,648,13.2,23.4
 Jared McCain,Oklahoma City Thunder,23,647,11.8,22.4
-Payton Pritchard,Boston Celtics,23,646,14.0,21.0
 Landry Shamet,New York Knicks,23,644,12.6,14.5
 Miles Bridges,Phoenix Suns,22,643,17.6,19.5
 Ausar Thompson,Detroit Pistons,21,629,18.6,17.5
-Jaylen Wells,Memphis Grizzlies,24,629,13.6,14.6
 Donovan Clingan,Portland Trail Blazers,23,628,21.0,16.2
 Matas Buzelis,Chicago Bulls,22,625,14.1,22.6
-De'Aaron Fox,San Antonio Spurs,21,623,14.4,19.3
-P.J. Washington,Dallas Mavericks,20,618,13.0,19.2
+P.J. Washington,Dallas Mavericks,20,618,13.1,19.2
 Jrue Holiday,Portland Trail Blazers,22,618,16.1,20.7
 Immanuel Quickley,Toronto Raptors,19,617,17.2,22.6
 Andrew Nembhard,Indiana Pacers,19,616,12.6,20.8
 Ajay Mitchell,Oklahoma City Thunder,21,615,17.7,24.7
 OG Anunoby,New York Knicks,18,614,14.5,20.7
 Austin Reaves,Los Angeles Lakers,17,613,18.4,26.2
+Cam Spencer,Memphis Grizzlies,25,613,21.0,19.3
+Paul George,Boston Celtics,20,611,17.2,27.2
 Isaiah Hartenstein,Oklahoma City Thunder,23,608,16.3,14.3
 Kyle Kuzma,Milwaukee Bucks,22,605,12.9,20.6
+Dylan Harper,San Antonio Spurs,20,602,19.9,24.2
 Jaime Jaquez Jr.,Milwaukee Bucks,22,602,14.8,22.1
 Brandon Miller,Charlotte Hornets,19,597,11.8,31.6
-Dylan Harper,San Antonio Spurs,19,594,19.8,24.3
+Aaron Wiggins,Atlanta Hawks,23,596,13.8,21.8
 Quentin Grimes,Los Angeles Lakers,21,591,13.0,17.0
 Derrick Jones Jr.,LA Clippers,21,591,14.3,14.9
 LeBron James,Philadelphia 76ers,18,590,20.0,23.0
-Sidy Cissoko,Portland Trail Blazers,23,586,10.4,12.7
+Sidy Cissoko,Portland Trail Blazers,23,586,10.5,12.7
+Keldon Johnson,San Antonio Spurs,25,582,12.4,16.4
 Scoot Henderson,Portland Trail Blazers,23,578,8.3,22.5
-Paul George,Boston Celtics,19,577,18.1,27.4
 Aaron Gordon,Denver Nuggets,20,577,12.0,17.0
 Alex Sarr,Washington Wizards,22,576,14.8,15.9
-Cam Spencer,Memphis Grizzlies,24,576,21.3,19.3
 Kentavious Caldwell-Pope,Philadelphia 76ers,24,575,9.6,10.1
-Jalen Green,New Orleans Pelicans,21,575,11.4,23.3
+Jalen Green,New Orleans Pelicans,21,575,11.5,23.3
 Kevin Huerter,Detroit Pistons,21,571,10.6,17.7
 Josh Giddey,Chicago Bulls,20,571,13.8,20.0
 Rui Hachimura,LA Clippers,19,571,13.3,20.6
 Josh Hart,New York Knicks,18,567,10.5,14.0
 John Collins,Detroit Pistons,22,566,13.6,19.1
-Keldon Johnson,San Antonio Spurs,24,566,12.6,16.2
 Jake LaRavia,Los Angeles Lakers,22,565,10.6,11.3
 Fred VanVleet,Houston Rockets,19,565,16.0,18.5
 Jarrett Allen,Cleveland Cavaliers,20,565,21.1,16.9
 Aaron Nesmith,Indiana Pacers,20,565,9.4,19.0
-Tristan da Silva,Orlando Magic,19,564,14.8,18.1
+Tristan da Silva,Orlando Magic,19,564,14.9,18.1
 Ryan Rollins,Milwaukee Bucks,22,564,12.0,22.9
 Scottie Barnes,Toronto Raptors,16,563,24.8,34.4
-Aaron Wiggins,Atlanta Hawks,22,562,14.2,21.8
 Kyrie Irving,Dallas Mavericks,18,560,19.1,27.1
 Brayden Burries,Milwaukee Bucks,24,558,16.2,21.4
-Collin Gillespie,Phoenix Suns,22,556,13.9,18.7
-Ty Jerome,Memphis Grizzlies,19,554,20.0,32.2
+Collin Gillespie,Phoenix Suns,22,556,14.0,18.7
+Ty Jerome,Memphis Grizzlies,19,554,20.1,32.2
 Andrew Wiggins,Miami Heat,22,552,10.2,14.8
 Kris Dunn,LA Clippers,22,551,13.5,13.1
 Matisse Thybulle,Los Angeles Lakers,23,550,12.4,12.3
 Moussa Diabate,Charlotte Hornets,18,550,19.9,13.4
 Herbert Jones,New Orleans Pelicans,22,550,5.4,14.5
 Day'Ron Sharpe,Brooklyn Nets,22,547,20.1,16.1
-Joel Embiid,Philadelphia 76ers,17,546,19.2,29.5
+Joel Embiid,Philadelphia 76ers,17,546,19.3,29.5
+Neemias Queta,Boston Celtics,23,542,17.7,18.3
 LaMelo Ball,Minnesota Timberwolves,19,542,15.3,28.9
 Bilal Coulibaly,Washington Wizards,22,542,9.7,12.1
 Tari Eason,Houston Rockets,23,542,14.9,19.1
 Anthony Black,Orlando Magic,17,541,14.4,22.1
 Damian Lillard,Portland Trail Blazers,18,540,18.3,28.1
-Luguentz Dort,Atlanta Hawks,22,538,10.5,17.0
+Luguentz Dort,Atlanta Hawks,22,538,10.5,17.1
 Isaac Okoro,Chicago Bulls,22,537,9.0,12.5
 Kelly Oubre Jr.,Indiana Pacers,21,537,15.4,19.0
 Brook Lopez,LA Clippers,22,534,18.4,22.4
@@ -143,24 +144,23 @@ Cade Cunningham,Detroit Pistons,15,524,21.9,30.7
 Derik Queen,New Orleans Pelicans,24,522,18.4,24.2
 Cameron Johnson,Denver Nuggets,18,522,12.4,18.8
 Terrence Shannon Jr.,Minnesota Timberwolves,21,520,16.0,21.7
-Klay Thompson,Miami Heat,21,518,14.3,22.3
+Klay Thompson,Miami Heat,21,518,14.4,22.3
 Jakob Poeltl,Toronto Raptors,20,517,16.6,15.7
 Jamal Shead,Toronto Raptors,22,517,12.2,18.0
-Neemias Queta,Boston Celtics,22,515,17.8,18.7
 Daniel Gafford,Dallas Mavericks,22,510,18.9,14.9
 De'Anthony Melton,Golden State Warriors,22,509,13.3,19.9
 Kel'el Ware,Milwaukee Bucks,24,507,19.7,20.8
-Kenrich Williams,Oklahoma City Thunder,23,504,14.3,15.1
+Kenrich Williams,Oklahoma City Thunder,23,504,14.4,15.1
 Myles Turner,Milwaukee Bucks,19,497,11.1,15.6
 Sandro Mamukelashvili,Los Angeles Lakers,23,494,13.8,17.4
+Sam Hauser,Boston Celtics,24,493,12.8,13.6
 Trey Murphy III,New Orleans Pelicans,15,493,16.6,19.9
-Cameron Boozer,Memphis Grizzlies,16,492,18.3,25.1
+Cameron Boozer,Memphis Grizzlies,16,492,18.4,25.1
 Noah Clowney,Brooklyn Nets,22,490,10.8,15.6
 Draymond Green,Golden State Warriors,19,489,9.2,11.2
 Brice Sensabaugh,Utah Jazz,24,487,15.0,23.5
 Trey Lyles,Minnesota Timberwolves,24,486,13.2,13.5
 Jalen Smith,Chicago Bulls,19,484,19.6,19.8
-Sam Hauser,Boston Celtics,23,480,12.9,13.4
 RJ Barrett,Toronto Raptors,14,477,16.8,26.7
 Jaxson Hayes,Utah Jazz,20,474,18.2,14.8
 Oso Ighodaro,Phoenix Suns,20,473,11.4,12.9
@@ -168,23 +168,23 @@ Keegan Murray,Sacramento Kings,15,472,9.4,17.3
 Grayson Allen,Charlotte Hornets,17,467,16.2,20.5
 Keaton Wagler,LA Clippers,22,464,13.1,24.7
 Ziaire Williams,Los Angeles Lakers,20,453,15.0,13.6
-Ivica Zubac,Indiana Pacers,18,449,17.7,18.5
+Ivica Zubac,Indiana Pacers,18,449,17.8,18.5
 Tre Jones,Chicago Bulls,22,448,20.2,23.7
-Duncan Robinson,Detroit Pistons,15,445,15.1,20.2
+Duncan Robinson,Detroit Pistons,15,445,15.2,20.2
 Collin Murray-Boyles,Toronto Raptors,19,445,14.3,19.4
-Mikel Brown Jr.,Brooklyn Nets,18,444,11.6,24.6
+Baylor Scheierman,Boston Celtics,24,444,11.5,14.5
+Mikel Brown Jr.,Brooklyn Nets,18,444,11.7,24.6
 Bennett Stirtz,Oklahoma City Thunder,23,443,14.2,15.5
 Tyrese Proctor,Cleveland Cavaliers,22,443,12.5,16.3
+Kingston Flemings,Atlanta Hawks,19,442,8.6,15.8
 Quenton Jackson,Indiana Pacers,21,441,15.2,18.4
 Precious Achiuwa,Sacramento Kings,19,439,15.3,17.9
-Jamison Battle,Toronto Raptors,22,437,13.0,16.2
+Jamison Battle,Toronto Raptors,22,437,13.1,16.2
 Naji Marshall,Dallas Mavericks,19,437,13.5,20.8
 Meleek Thomas,Cleveland Cavaliers,19,433,15.4,21.3
 Joan Beringer,Minnesota Timberwolves,24,431,18.7,11.1
 Allen Graves,Toronto Raptors,22,429,14.2,13.4
-Baylor Scheierman,Boston Celtics,23,425,11.7,14.8
-Khaman Maluach,Phoenix Suns,22,419,17.0,15.9
-Kingston Flemings,Atlanta Hawks,18,417,9.0,16.0
+Khaman Maluach,Phoenix Suns,22,419,17.1,15.9
 DeMar DeRozan,Denver Nuggets,19,415,11.2,21.5
 Bobby Portis,Miami Heat,22,414,11.9,18.8
 Keon Ellis,Brooklyn Nets,21,412,8.9,11.4
@@ -194,10 +194,10 @@ Javonte Green,Detroit Pistons,22,406,12.8,14.9
 Aday Mara,Oklahoma City Thunder,18,406,20.0,18.7
 Obi Toppin,Indiana Pacers,20,405,15.7,21.7
 Sam Merrill,Cleveland Cavaliers,17,403,12.1,13.5
-Georges Niang,Golden State Warriors,22,402,7.8,18.0
+Georges Niang,Golden State Warriors,22,402,7.9,18.0
 Jordan Poole,New Orleans Pelicans,18,402,17.1,20.9
 Dean Wade,Philadelphia 76ers,15,401,9.8,7.6
-Bones Hyland,Minnesota Timberwolves,24,400,22.3,26.9
+Bones Hyland,Minnesota Timberwolves,24,400,22.4,26.9
 Svi Mykhailiuk,Utah Jazz,20,400,8.8,16.5
 Buddy Hield,Chicago Bulls,20,399,16.7,19.4
 Nate Ament,Milwaukee Bucks,22,398,7.5,16.0
@@ -213,60 +213,60 @@ Evan Mobley,Cleveland Cavaliers,12,385,20.0,19.3
 Norman Powell,Chicago Bulls,13,384,16.5,28.1
 Will Richard,Golden State Warriors,21,383,10.7,13.7
 Emanuel Sharp,Sacramento Kings,22,383,6.0,14.2
+Zach Edey,Memphis Grizzlies,19,380,16.9,16.9
 Marcus Smart,Houston Rockets,17,375,7.1,16.6
 Morez Johnson Jr.,Dallas Mavericks,21,374,11.2,18.3
 Jalen Suggs,Orlando Magic,13,373,8.8,19.4
 Jordan Goodwin,Phoenix Suns,18,370,15.5,17.0
 CJ McCollum,Atlanta Hawks,14,369,14.9,23.6
+Kris Murray,Memphis Grizzlies,21,369,11.3,10.9
 Gui Santos,Golden State Warriors,19,365,13.6,17.7
 Walter Clayton Jr.,Dallas Mavericks,21,364,11.9,18.7
 Alex Caruso,Oklahoma City Thunder,17,363,18.1,16.4
+Taylor Hendricks,Memphis Grizzlies,20,363,15.6,18.2
 Egor Demin,Brooklyn Nets,16,362,9.6,24.1
 Luke Kornet,San Antonio Spurs,24,361,14.6,9.6
-Zach Edey,Memphis Grizzlies,18,361,17.2,16.7
 Luke Kennard,Phoenix Suns,21,361,13.0,15.9
-Trevon Brazile,Denver Nuggets,21,357,13.7,12.4
+Trevon Brazile,Denver Nuggets,21,357,13.8,12.4
+Isaiah Stewart,Memphis Grizzlies,19,356,16.9,21.7
 Isaiah Jackson,LA Clippers,21,354,19.7,18.8
 Ryan Kalkbrenner,Charlotte Hornets,20,352,18.0,9.6
 AJ Green,Milwaukee Bucks,22,351,10.8,14.5
 Royce O'Neale,Charlotte Hornets,18,350,7.7,11.5
 Miles McBride,New York Knicks,20,348,11.6,15.7
-Kris Murray,Memphis Grizzlies,20,346,11.7,11.0
 Jarace Walker,Indiana Pacers,20,343,8.8,18.3
-Charles Bassey,Golden State Warriors,20,342,21.6,20.6
+Charles Bassey,Golden State Warriors,20,342,21.7,20.6
 Jaylon Tyson,Cleveland Cavaliers,14,340,6.4,16.5
 Coby White,Charlotte Hornets,14,338,16.9,33.4
-Isaiah Stewart,Memphis Grizzlies,18,336,17.4,21.8
-Taylor Hendricks,Memphis Grizzlies,19,335,16.1,18.2
+Hugo Gonzalez,Boston Celtics,24,333,10.3,13.9
 Jerami Grant,Memphis Grizzlies,15,332,13.8,19.2
 Max Christie,Dallas Mavericks,19,332,9.6,16.5
 Ryan Dunn,Phoenix Suns,22,330,14.3,11.9
 Mo Bamba,Utah Jazz,17,330,19.0,13.6
 Caleb Martin,Dallas Mavericks,15,330,14.3,11.1
-Hugo Gonzalez,Boston Celtics,23,321,9.3,13.7
+Mitchell Robinson,Boston Celtics,18,326,14.8,11.6
+Jordan Walsh,Boston Celtics,22,324,11.6,14.2
+Carter Bryant,San Antonio Spurs,24,320,7.9,13.5
 Kasparas Jakucionis,Milwaukee Bucks,19,320,15.2,21.3
 Karlo Matkovic,New Orleans Pelicans,20,320,10.8,15.0
 Christian Anderson,Charlotte Hornets,20,319,12.6,19.6
+Javon Small,Memphis Grizzlies,17,318,15.0,20.4
 Leaky Black,Sacramento Kings,17,313,12.1,10.1
 Nolan Traore,Brooklyn Nets,14,312,17.0,23.4
-Jordan Walsh,Boston Celtics,21,311,12.0,14.3
 Jabari Walker,Philadelphia 76ers,20,310,15.2,17.1
 Al Horford,Golden State Warriors,19,310,9.3,13.9
 Ronald Holland II,Detroit Pistons,19,307,12.6,19.0
 Caleb Wilson,Chicago Bulls,10,307,14.9,28.2
-Javon Small,Memphis Grizzlies,16,307,15.0,20.1
-Mitchell Robinson,Boston Celtics,17,305,14.1,11.6
-Carter Bryant,San Antonio Spurs,23,303,8.1,14.1
+Harrison Barnes,San Antonio Spurs,22,305,9.6,14.5
 Micah Peavy,Oklahoma City Thunder,17,303,6.9,11.1
 Goga Bitadze,Orlando Magic,19,302,15.2,11.6
 Malik Monk,Sacramento Kings,18,300,12.4,24.6
-Stephen Curry,Golden State Warriors,11,296,34.6,34.1
+Stephen Curry,Golden State Warriors,11,296,34.7,34.1
 Patrick Williams,Chicago Bulls,15,295,9.7,15.6
-Harrison Barnes,San Antonio Spurs,21,294,10.0,14.5
 Bub Carrington,Washington Wizards,19,293,8.7,12.0
 Isaiah Joe,Detroit Pistons,12,290,19.5,23.4
 Moritz Wagner,Brooklyn Nets,17,290,18.9,19.4
-Luka Garza,Boston Celtics,23,286,14.5,17.6
+Luka Garza,Boston Celtics,23,286,14.6,17.6
 Dennis Schroder,Charlotte Hornets,10,286,7.3,20.2
 Dejounte Murray,New Orleans Pelicans,9,283,13.4,20.0
 Noa Essengue,Chicago Bulls,21,282,10.6,19.0
@@ -283,58 +283,58 @@ Marvin Bagley III,Denver Nuggets,21,257,17.6,19.5
 Gradey Dick,LA Clippers,17,255,13.1,17.8
 Yves Missi,New Orleans Pelicans,12,254,13.0,13.1
 Bogdan Bogdanovic,Houston Rockets,21,254,11.7,16.7
-Jase Richardson,Orlando Magic,15,250,6.6,16.7
+Jase Richardson,Orlando Magic,15,250,6.7,16.7
 Thomas Bryant,Cleveland Cavaliers,17,248,17.6,18.9
 Lauri Markkanen,Utah Jazz,8,247,15.9,24.2
-Nic Claxton,Chicago Bulls,12,246,14.6,15.0
-Tidjane Salaun,Charlotte Hornets,19,243,13.5,14.8
+Nic Claxton,Chicago Bulls,12,246,14.7,15.0
+Tidjane Salaun,Charlotte Hornets,19,243,13.6,14.8
 Chaney Johnson,Brooklyn Nets,15,238,6.8,14.4
 Nique Clifford,Oklahoma City Thunder,20,238,6.9,14.5
 Adem Bona,Philadelphia 76ers,16,237,10.4,10.7
 Brandon Williams,Golden State Warriors,15,235,17.8,30.9
 Jamal Cain,Orlando Magic,17,235,5.9,16.1
+Zuby Ejiofor,Atlanta Hawks,17,233,13.9,14.1
 Tyler Kolek,New York Knicks,19,233,14.5,15.1
-Ousmane Dieng,Milwaukee Bucks,14,231,13.3,14.5
+Ousmane Dieng,Milwaukee Bucks,14,231,13.4,14.5
+Corey Kispert,Atlanta Hawks,16,229,19.5,20.9
 Nikola Vucevic,Orlando Magic,18,228,12.1,16.6
 Braden Smith,Indiana Pacers,14,228,11.4,15.2
 Jevon Carter,Orlando Magic,16,224,12.5,14.8
-Khris Middleton,Washington Wizards,15,222,6.0,12.4
-Zuby Ejiofor,Atlanta Hawks,16,222,14.7,14.2
-Ja Morant,Portland Trail Blazers,8,220,16.9,26.9
+Khris Middleton,Washington Wizards,15,222,6.1,12.4
+Ja Morant,Portland Trail Blazers,8,220,17.0,26.9
+Olivier-Maxence Prosper,Memphis Grizzlies,18,220,11.3,19.1
 Dylan Cardwell,Sacramento Kings,15,210,12.4,12.2
-Olivier-Maxence Prosper,Memphis Grizzlies,17,208,11.3,18.6
 Trendon Watford,New Orleans Pelicans,11,207,12.7,12.4
-Corey Kispert,Atlanta Hawks,15,205,20.0,21.6
 Jordan Hawkins,Chicago Bulls,14,200,11.4,18.9
 Jarred Vanderbilt,Los Angeles Lakers,18,196,11.9,6.5
 Spencer Jones,Denver Nuggets,11,195,5.6,9.0
 Jose Alvarado,New York Knicks,16,190,11.9,17.2
 Leonard Miller,Chicago Bulls,14,189,11.2,17.9
 Bennedict Mathurin,New Orleans Pelicans,13,189,6.9,18.4
-Will Riley,Washington Wizards,20,188,9.5,16.5
+Will Riley,Washington Wizards,20,188,9.6,16.5
 Brandon Ingram,LA Clippers,6,186,14.3,30.8
 Kyle Filipowski,Utah Jazz,17,184,11.6,22.5
-Santi Aldama,Dallas Mavericks,13,182,13.8,18.5
+Santi Aldama,Dallas Mavericks,13,182,13.9,18.5
 Tyus Jones,Denver Nuggets,17,181,7.8,13.0
 Tim Hardaway Jr.,Miami Heat,13,180,3.2,17.9
 GG Jackson,Memphis Grizzlies,12,180,10.3,21.9
-Marcus Sasser,Dallas Mavericks,13,180,8.0,15.5
+Marcus Sasser,Dallas Mavericks,13,180,8.1,15.5
+Jordan McLaughlin,San Antonio Spurs,17,178,14.2,12.6
 Nikola Jovic,Miami Heat,13,174,11.2,15.3
 Josh Dix,Oklahoma City Thunder,10,173,5.1,10.6
 Bryce McGowens,New Orleans Pelicans,12,171,16.8,15.9
 Tyrese Haliburton,Indiana Pacers,6,169,29.9,27.0
 Grant Williams,Charlotte Hornets,8,168,10.5,16.3
-Jordan McLaughlin,San Antonio Spurs,16,167,12.8,12.7
 Myron Gardner,Miami Heat,16,166,10.0,14.5
 Craig Porter Jr.,Cleveland Cavaliers,16,165,9.8,10.2
 Daeqwon Plowden,Sacramento Kings,15,164,6.6,12.7
 Jaylen Clark,Minnesota Timberwolves,12,163,11.8,14.3
-Quinten Post,Memphis Grizzlies,15,161,7.9,17.8
+Quinten Post,Memphis Grizzlies,16,162,8.0,17.7
 LJ Cryer,Golden State Warriors,14,160,13.6,23.2
-Zach Collins,Chicago Bulls,14,160,8.5,16.3
+Zach Collins,Chicago Bulls,14,160,8.6,16.3
+Jahmai Mashack,Memphis Grizzlies,13,158,6.0,7.0
 Jaylin Williams,Oklahoma City Thunder,9,154,3.6,12.5
 Mohamed Diawara,New York Knicks,13,147,10.3,14.0
-Jahmai Mashack,Memphis Grizzlies,12,147,6.1,7.2
 Jock Landale,Atlanta Hawks,10,143,13.9,20.4
 T.J. McConnell,Indiana Pacers,10,143,21.0,25.7
 Baba Miller,LA Clippers,17,142,16.0,18.2
@@ -363,9 +363,11 @@ Jaren Jackson Jr.,Utah Jazz,4,104,14.7,27.0
 Ron Harper Jr.,Boston Celtics,14,104,6.3,16.7
 Pacome Dadiet,New York Knicks,10,104,10.8,17.5
 Chaz Lanier,Detroit Pistons,11,103,11.1,13.3
+Tarris Reed Jr.,San Antonio Spurs,14,101,10.0,14.9
+Scotty Pippen Jr.,Memphis Grizzlies,6,100,11.5,21.8
 Jusuf Nurkic,Utah Jazz,5,100,19.8,17.7
 Jaron Pierre Jr.,New Orleans Pelicans,7,99,6.3,22.8
-Ryan Nembhard,Denver Nuggets,8,98,7.7,21.4
+Ryan Nembhard,Denver Nuggets,8,98,7.8,21.4
 DeAndre Jordan,New Orleans Pelicans,6,97,17.5,8.9
 Chris Youngblood,Portland Trail Blazers,8,97,8.3,18.8
 Jalen Williams,Oklahoma City Thunder,3,95,10.8,21.3
@@ -375,24 +377,22 @@ Kobe Brown,Indiana Pacers,8,93,10.4,13.7
 Hannes Steinbach,Charlotte Hornets,8,92,16.9,14.9
 Julian Strawther,Denver Nuggets,5,91,11.5,23.0
 Chet Holmgren,Oklahoma City Thunder,3,90,19.1,17.7
-Tarris Reed Jr.,San Antonio Spurs,13,90,12.7,14.4
-Mike Conley,Boston Celtics,9,89,26.5,15.2
+Mike Conley,Boston Celtics,9,89,26.6,15.2
 Alex Karaban,Sacramento Kings,9,85,-0.0,9.0
 Norchad Omier,Cleveland Cavaliers,7,85,19.2,8.9
 Tony Bradley,Utah Jazz,9,84,9.4,11.0
-Oscar Tshiebwe,Houston Rockets,12,84,22.5,14.7
+Oscar Tshiebwe,Houston Rockets,12,84,22.6,14.7
 Brooks Barnhizer,Oklahoma City Thunder,13,83,16.2,13.0
 Kyle Anderson,Toronto Raptors,11,83,9.8,13.8
-Scotty Pippen Jr.,Memphis Grizzlies,5,81,11.6,21.4
-Justin Edwards,Philadelphia 76ers,11,81,8.6,18.7
-Liam McNeeley,Charlotte Hornets,9,80,4.3,20.9
+Justin Edwards,Philadelphia 76ers,11,81,8.7,18.7
+Liam McNeeley,Charlotte Hornets,9,80,4.4,20.9
 Josh Minott,Brooklyn Nets,11,80,11.4,21.6
-Chris Cenac Jr.,Boston Celtics,10,80,7.8,18.7
-Zyon Pullin,Minnesota Timberwolves,9,75,13.7,16.0
+Chris Cenac Jr.,Boston Celtics,10,80,7.8,18.8
+Zyon Pullin,Minnesota Timberwolves,9,75,13.8,16.0
 Justin Champagnie,Washington Wizards,4,74,21.3,12.7
 Isaiah Crawford,Houston Rockets,13,72,18.9,13.7
 Cody Williams,Minnesota Timberwolves,13,71,-3.6,8.9
-Vit Krejci,Portland Trail Blazers,7,71,7.2,14.6
+Vit Krejci,Portland Trail Blazers,7,71,7.3,14.6
 Jonathan Mogbo,Sacramento Kings,5,71,7.5,12.6
 Caris LeVert,Milwaukee Bucks,8,70,12.4,11.4
 Paolo Banchero,Orlando Magic,2,67,26.3,26.2
@@ -411,12 +411,12 @@ Lawson Lovering,Memphis Grizzlies,7,54,0.1,11.8
 Tre Mann,Washington Wizards,11,53,7.8,14.7
 Kawhi Leonard,Toronto Raptors,2,52,20.2,37.6
 Kevon Looney,Los Angeles Lakers,6,51,13.7,8.3
-Jamaree Bouyea,Phoenix Suns,9,51,17.0,12.6
+Jamaree Bouyea,Phoenix Suns,9,51,17.1,12.6
 Tacko Fall,Philadelphia 76ers,7,51,14.2,12.0
 Bruce Thornton,Houston Rockets,13,50,10.8,21.0
 Cason Wallace,Oklahoma City Thunder,3,49,12.8,20.1
 Cam Thomas,Utah Jazz,3,49,13.6,24.8
-Sergio de Larrea,Dallas Mavericks,4,47,10.8,19.9
+Sergio de Larrea,Dallas Mavericks,4,47,10.9,19.9
 Koa Peat,Phoenix Suns,12,47,18.0,22.3
 Cameron Carr,Los Angeles Lakers,8,47,7.7,20.8
 Moussa Cisse,Dallas Mavericks,12,45,10.6,10.9
@@ -432,11 +432,11 @@ Duop Reath,Phoenix Suns,8,38,15.8,20.4
 Tobi Lawal,Dallas Mavericks,8,37,13.0,13.8
 Drake Powell,Brooklyn Nets,5,36,9.5,11.8
 Nikola Topic,Oklahoma City Thunder,3,34,1.6,18.8
-Dalton Knecht,New York Knicks,4,32,15.0,12.4
+Dalton Knecht,New York Knicks,4,32,15.1,12.4
 Malachi Smith,Toronto Raptors,5,32,10.8,15.8
 Julian Reese,New Orleans Pelicans,6,31,8.5,9.3
 Jett Howard,Dallas Mavericks,8,30,8.2,22.6
-Tristan Enaruna,Cleveland Cavaliers,3,30,6.2,15.4
+Tristan Enaruna,Cleveland Cavaliers,3,30,6.3,15.4
 Ja'Kobi Gillespie,San Antonio Spurs,5,29,9.0,14.7
 Jalen Pickett,LA Clippers,6,27,16.2,14.5
 Anthony Gill,Washington Wizards,7,27,8.5,16.6
@@ -445,25 +445,25 @@ Kevin Porter Jr.,Orlando Magic,2,27,4.2,17.8
 Isaiah Evans,Minnesota Timberwolves,8,26,-7.0,19.5
 Jaden Hardy,Los Angeles Lakers,8,26,7.1,27.4
 Maxime Raynaud,Sacramento Kings,2,26,13.7,18.0
-Nick Martinelli,LA Clippers,6,25,22.9,23.4
+Nick Martinelli,LA Clippers,6,25,23.0,23.4
 Dorian Finney-Smith,Atlanta Hawks,6,24,8.2,13.7
-Cam Whitmore,Denver Nuggets,3,24,22.3,27.7
-John Tonje,Portland Trail Blazers,6,24,17.0,27.6
+Cam Whitmore,Denver Nuggets,3,24,22.4,27.7
+John Tonje,Portland Trail Blazers,6,24,17.1,27.6
 Carson Cooper,Los Angeles Lakers,3,23,11.8,12.1
 Karim Lopez,Memphis Grizzlies,7,22,16.1,15.3
-Ebuka Okorie,Detroit Pistons,5,21,8.6,32.2
+David Jones Garcia,San Antonio Spurs,7,21,-3.3,28.1
+Ebuka Okorie,Detroit Pistons,5,21,8.7,32.2
 Taurean Prince,Detroit Pistons,3,21,9.2,14.5
-David Jones Garcia,San Antonio Spurs,6,20,-1.6,25.3
 Pat Spencer,Phoenix Suns,5,20,10.8,21.7
 Nick Richards,Miami Heat,8,18,14.5,18.7
 Bronny James,Los Angeles Lakers,7,18,4.7,18.4
 Zeke Nnaji,Denver Nuggets,5,18,22.1,21.1
 DaRon Holmes II,Denver Nuggets,6,17,6.0,15.5
 Isaac Jones,Detroit Pistons,5,16,11.8,11.0
-Devin Carter,Boston Celtics,2,16,-12.4,16.1
+Devin Carter,Boston Celtics,2,16,-12.4,16.2
 Tyler Nickel,New York Knicks,3,16,-2.8,16.5
 Colin Castleton,Orlando Magic,4,14,28.1,24.8
-Ben Saraf,Brooklyn Nets,2,13,16.5,20.0
+Ben Saraf,Brooklyn Nets,2,13,16.6,20.0
 Bogoljub Markovic,Milwaukee Bucks,3,13,12.5,3.2
 Ben Sheppard,Indiana Pacers,1,12,1.9,10.8
 PJ Hall,Charlotte Hornets,2,12,1.3,10.7

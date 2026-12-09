@@ -679,3 +679,7 @@ event_id,date,season_type,team,opp,home,pts,opp_pts,min,fgm,fga,tpm,tpa,ftm,fta,
 401937105,2026-12-07,2,Chicago Bulls,Brooklyn Nets,1,91,118,239,33,81,14,36,11,12,9,23,25,9,4,18,23,-1.5,226.5
 401937106,2026-12-07,2,Golden State Warriors,New Orleans Pelicans,0,120,119,240,40,98,14,35,26,37,21,42,26,5,5,14,23,3.5,234.5
 401937106,2026-12-07,2,New Orleans Pelicans,Golden State Warriors,1,119,120,239,39,88,16,39,25,31,5,34,21,10,7,10,30,3.5,234.5
+401937079,2026-12-08,2,Atlanta Hawks,Boston Celtics,1,97,111,240,32,88,13,47,20,22,14,32,25,4,1,17,19,5.5,217.5
+401937079,2026-12-08,2,Boston Celtics,Atlanta Hawks,0,111,97,241,38,82,16,41,19,25,7,37,22,12,4,12,22,5.5,217.5
+401937080,2026-12-08,2,Memphis Grizzlies,San Antonio Spurs,1,91,109,241,34,91,10,40,13,17,15,36,21,4,3,14,27,9.5,218.5
+401937080,2026-12-08,2,San Antonio Spurs,Memphis Grizzlies,0,109,91,241,34,87,15,43,26,32,13,35,24,7,8,12,19,9.5,218.5

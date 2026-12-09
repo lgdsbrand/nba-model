@@ -1,6 +1,4 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
-401937079,2026-12-08,7:00 PM ET,Boston Celtics,Atlanta Hawks,,,
-401937080,2026-12-08,9:30 PM ET,San Antonio Spurs,Memphis Grizzlies,,,
 401937107,2026-12-10,7:00 PM ET,New York Knicks,Charlotte Hornets,,,
 401937108,2026-12-10,7:00 PM ET,Chicago Bulls,Orlando Magic,,,
 401937109,2026-12-10,7:00 PM ET,Indiana Pacers,Washington Wizards,,,
@@ -14,3 +12,4 @@ GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
 401937115,2026-12-10,10:00 PM ET,Utah Jazz,Los Angeles Lakers,,,
 401937116,2026-12-10,10:00 PM ET,Minnesota Timberwolves,Sacramento Kings,,,
 401937117,2026-12-10,10:30 PM ET,Houston Rockets,LA Clippers,,,
+401909456,2026-12-11,8:00 PM ET,San Antonio Spurs,Boston Celtics,,,
