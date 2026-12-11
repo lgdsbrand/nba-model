@@ -1,15 +1,10 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
-401937107,2026-12-10,7:00 PM ET,New York Knicks,Charlotte Hornets,,4.5,208.5
-401937108,2026-12-10,7:00 PM ET,Chicago Bulls,Orlando Magic,,-8.5,221.5
-401937109,2026-12-10,7:00 PM ET,Indiana Pacers,Washington Wizards,,4.5,233.5
-401938680,2026-12-10,7:00 PM ET,Detroit Pistons,Philadelphia 76ers,,-4.5,213.5
-401937110,2026-12-10,7:30 PM ET,New Orleans Pelicans,Brooklyn Nets,,-1.5,231.5
-401937111,2026-12-10,7:30 PM ET,Cleveland Cavaliers,Miami Heat,,-1.5,235.5
-401937112,2026-12-10,8:00 PM ET,Toronto Raptors,Milwaukee Bucks,,6.5,227.5
-401938765,2026-12-10,8:00 PM ET,Portland Trail Blazers,Dallas Mavericks,,-1.5,226.5
-401937113,2026-12-10,9:00 PM ET,Oklahoma City Thunder,Phoenix Suns,,3.5,220.5
-401937114,2026-12-10,10:00 PM ET,Denver Nuggets,Golden State Warriors,,1.5,231.5
-401937115,2026-12-10,10:00 PM ET,Utah Jazz,Los Angeles Lakers,,-6.5,222.5
-401937116,2026-12-10,10:00 PM ET,Minnesota Timberwolves,Sacramento Kings,,9.5,215.5
-401937117,2026-12-10,10:30 PM ET,Houston Rockets,LA Clippers,,9.5,220.5
-401909456,2026-12-11,8:00 PM ET,San Antonio Spurs,Boston Celtics,,2.5,211.5
+401909456,2026-12-11,8:00 PM ET,San Antonio Spurs,Boston Celtics,,1.5,211.5
+401910090,2026-12-12,5:00 PM ET,Milwaukee Bucks,Memphis Grizzlies,,,
+401910091,2026-12-12,7:00 PM ET,Charlotte Hornets,Washington Wizards,,,
+401910092,2026-12-12,7:30 PM ET,Orlando Magic,Philadelphia 76ers,,,
+401910093,2026-12-12,8:00 PM ET,Golden State Warriors,Cleveland Cavaliers,,,
+401910094,2026-12-12,8:30 PM ET,New York Knicks,Miami Heat,,,
+401910095,2026-12-12,9:00 PM ET,Minnesota Timberwolves,Phoenix Suns,,,
+401910096,2026-12-12,9:30 PM ET,Denver Nuggets,Utah Jazz,,,
+401910097,2026-12-12,10:00 PM ET,Atlanta Hawks,Portland Trail Blazers,,,
