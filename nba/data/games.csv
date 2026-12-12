@@ -1,12 +1,12 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
 401910090,2026-12-12,5:00 PM ET,Milwaukee Bucks,Memphis Grizzlies,,-8.5,226.5
-401910091,2026-12-12,7:00 PM ET,Charlotte Hornets,Washington Wizards,,-1.5,218.5
-401910092,2026-12-12,7:30 PM ET,Orlando Magic,Philadelphia 76ers,,-2.5,214.5
+401910091,2026-12-12,7:00 PM ET,Charlotte Hornets,Washington Wizards,,1.5,216.5
+401910092,2026-12-12,7:30 PM ET,Orlando Magic,Philadelphia 76ers,,-2.5,213.5
 401910093,2026-12-12,8:00 PM ET,Golden State Warriors,Cleveland Cavaliers,,-2.5,232.5
-401910094,2026-12-12,8:30 PM ET,New York Knicks,Miami Heat,,-2.5,223.5
-401910095,2026-12-12,9:00 PM ET,Minnesota Timberwolves,Phoenix Suns,,1.5,215.5
-401910096,2026-12-12,9:30 PM ET,Denver Nuggets,Utah Jazz,,5.5,236.5
-401910097,2026-12-12,10:00 PM ET,Atlanta Hawks,Portland Trail Blazers,,-1.5,228.5
+401910094,2026-12-12,8:30 PM ET,New York Knicks,Miami Heat,,-2.5,224.5
+401910095,2026-12-12,9:00 PM ET,Minnesota Timberwolves,Phoenix Suns,,1.5,216.5
+401910096,2026-12-12,9:30 PM ET,Denver Nuggets,Utah Jazz,,5.5,235.5
+401910097,2026-12-12,10:00 PM ET,Atlanta Hawks,Portland Trail Blazers,,-1.5,225.5
 401910098,2026-12-13,3:00 PM ET,Boston Celtics,Brooklyn Nets,,,
 401910099,2026-12-13,3:30 PM ET,Toronto Raptors,Oklahoma City Thunder,,,
 401910100,2026-12-13,5:00 PM ET,Detroit Pistons,Indiana Pacers,,,
