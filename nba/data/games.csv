@@ -1,15 +1,18 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
-401910090,2026-12-12,5:00 PM ET,Milwaukee Bucks,Memphis Grizzlies,,-8.5,226.5
-401910091,2026-12-12,7:00 PM ET,Charlotte Hornets,Washington Wizards,,1.5,216.5
-401910092,2026-12-12,7:30 PM ET,Orlando Magic,Philadelphia 76ers,,-2.5,213.5
-401910093,2026-12-12,8:00 PM ET,Golden State Warriors,Cleveland Cavaliers,,-2.5,232.5
-401910094,2026-12-12,8:30 PM ET,New York Knicks,Miami Heat,,-2.5,224.5
-401910095,2026-12-12,9:00 PM ET,Minnesota Timberwolves,Phoenix Suns,,1.5,216.5
-401910096,2026-12-12,9:30 PM ET,Denver Nuggets,Utah Jazz,,5.5,235.5
-401910097,2026-12-12,10:00 PM ET,Atlanta Hawks,Portland Trail Blazers,,-1.5,225.5
-401910098,2026-12-13,3:00 PM ET,Boston Celtics,Brooklyn Nets,,,
-401910099,2026-12-13,3:30 PM ET,Toronto Raptors,Oklahoma City Thunder,,,
-401910100,2026-12-13,5:00 PM ET,Detroit Pistons,Indiana Pacers,,,
-401910101,2026-12-13,6:00 PM ET,Houston Rockets,Chicago Bulls,,,
-401910102,2026-12-13,7:00 PM ET,LA Clippers,San Antonio Spurs,,,
-401910103,2026-12-13,9:00 PM ET,New Orleans Pelicans,Sacramento Kings,,,
+401910098,2026-12-13,3:00 PM ET,Boston Celtics,Brooklyn Nets,,8.5,212.5
+401910099,2026-12-13,3:30 PM ET,Toronto Raptors,Oklahoma City Thunder,,-4.5,223.5
+401910100,2026-12-13,5:00 PM ET,Detroit Pistons,Indiana Pacers,,-1.5,218.5
+401910101,2026-12-13,6:00 PM ET,Houston Rockets,Chicago Bulls,,10.5,226.5
+401910102,2026-12-13,7:00 PM ET,LA Clippers,San Antonio Spurs,,-6.5,221.5
+401910103,2026-12-13,9:00 PM ET,New Orleans Pelicans,Sacramento Kings,,4.5,230.5
+401910104,2026-12-14,7:00 PM ET,Toronto Raptors,Charlotte Hornets,,,
+401910105,2026-12-14,7:00 PM ET,Brooklyn Nets,Detroit Pistons,,,
+401910106,2026-12-14,7:00 PM ET,Philadelphia 76ers,Orlando Magic,,,
+401910107,2026-12-14,7:30 PM ET,Washington Wizards,Boston Celtics,,,
+401910108,2026-12-14,8:00 PM ET,Miami Heat,Chicago Bulls,,,
+401910109,2026-12-14,8:00 PM ET,Milwaukee Bucks,Dallas Mavericks,,,
+401910110,2026-12-14,8:00 PM ET,Golden State Warriors,Memphis Grizzlies,,,
+401910111,2026-12-14,8:30 PM ET,New York Knicks,Houston Rockets,,,
+401910112,2026-12-14,9:00 PM ET,Atlanta Hawks,Phoenix Suns,,,
+401910113,2026-12-14,9:00 PM ET,Minnesota Timberwolves,Utah Jazz,,,
+401910114,2026-12-14,10:00 PM ET,New Orleans Pelicans,Los Angeles Lakers,,,
