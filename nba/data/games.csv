@@ -1,14 +1,16 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
-401910104,2026-12-14,7:00 PM ET,Toronto Raptors,Charlotte Hornets,,1.5,212.5
-401910105,2026-12-14,7:00 PM ET,Brooklyn Nets,Detroit Pistons,,-8.5,213.5
-401910106,2026-12-14,7:00 PM ET,Philadelphia 76ers,Orlando Magic,,1.5,210.5
-401910107,2026-12-14,7:30 PM ET,Washington Wizards,Boston Celtics,,-9.5,214.5
-401910108,2026-12-14,8:00 PM ET,Miami Heat,Chicago Bulls,,8.5,235.5
-401910109,2026-12-14,8:00 PM ET,Milwaukee Bucks,Dallas Mavericks,,-7.5,231.5
-401910110,2026-12-14,8:00 PM ET,Golden State Warriors,Memphis Grizzlies,,1.5,223.5
-401910111,2026-12-14,8:30 PM ET,New York Knicks,Houston Rockets,,-4.5,212.5
-401910112,2026-12-14,9:00 PM ET,Atlanta Hawks,Phoenix Suns,,-1.5,223.5
-401910113,2026-12-14,9:00 PM ET,Minnesota Timberwolves,Utah Jazz,,4.5,225.5
-401910114,2026-12-14,10:00 PM ET,New Orleans Pelicans,Los Angeles Lakers,,-7.5,228.5
-401910115,2026-12-15,8:00 PM ET,San Antonio Spurs,Cleveland Cavaliers,,,
-401910116,2026-12-15,11:00 PM ET,Denver Nuggets,Portland Trail Blazers,,,
+401910115,2026-12-15,8:00 PM ET,San Antonio Spurs,Cleveland Cavaliers,,4.5,225.5
+401910116,2026-12-15,11:00 PM ET,Denver Nuggets,Portland Trail Blazers,,1.5,231.5
+401910117,2026-12-16,7:00 PM ET,Washington Wizards,Boston Celtics,,,
+401910118,2026-12-16,7:00 PM ET,LA Clippers,Charlotte Hornets,,,
+401910119,2026-12-16,7:00 PM ET,Phoenix Suns,Detroit Pistons,,,
+401910120,2026-12-16,7:00 PM ET,Golden State Warriors,Indiana Pacers,,,
+401910121,2026-12-16,7:00 PM ET,Cleveland Cavaliers,Orlando Magic,,,
+401910122,2026-12-16,7:30 PM ET,Dallas Mavericks,Brooklyn Nets,,,
+401910123,2026-12-16,7:30 PM ET,San Antonio Spurs,Toronto Raptors,,,
+401910124,2026-12-16,8:00 PM ET,Utah Jazz,Chicago Bulls,,,
+401910125,2026-12-16,8:00 PM ET,Miami Heat,Memphis Grizzlies,,,
+401910126,2026-12-16,8:00 PM ET,New York Knicks,New Orleans Pelicans,,,
+401910127,2026-12-16,8:00 PM ET,Sacramento Kings,Oklahoma City Thunder,,,
+401910128,2026-12-16,8:30 PM ET,Milwaukee Bucks,Houston Rockets,,,
+401910129,2026-12-16,9:30 PM ET,Los Angeles Lakers,Minnesota Timberwolves,,,
