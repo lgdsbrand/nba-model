@@ -8426,7 +8426,7 @@
  "401910115": {
   "away_pts": 115.8,
   "away_win": 0.846,
-  "book_home_win": 0.3664556015356235,
+  "book_home_win": 0.33948652662847445,
   "fair_ml_away": -550,
   "fair_ml_home": 550,
   "fair_spread": 10.6,
@@ -8435,20 +8435,20 @@
   "home_win": 0.154,
   "line": {
    "book": "DraftKings",
-   "ml_away": -194.0,
-   "ml_home": 162.0,
+   "ml_away": -220.0,
+   "ml_home": 183.0,
    "open_ml_away": -194.0,
    "open_ml_home": 162.0,
    "open_spread": 4.5,
    "open_total": 227.5,
    "over_price": -108.0,
-   "spread": 4.5,
-   "spread_away_price": -115.0,
-   "spread_home_price": -105.0,
-   "total": 224.5,
+   "spread": 5.5,
+   "spread_away_price": -110.0,
+   "spread_home_price": -110.0,
+   "total": 223.5,
    "under_price": -112.0
   },
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910116": {
   "away_pts": 112.6,
@@ -8468,14 +8468,14 @@
    "open_ml_home": 106.0,
    "open_spread": 1.5,
    "open_total": 230.5,
-   "over_price": -114.0,
-   "spread": 2.5,
-   "spread_away_price": -104.0,
-   "spread_home_price": -116.0,
-   "total": 233.5,
-   "under_price": -106.0
+   "over_price": -115.0,
+   "spread": 1.5,
+   "spread_away_price": -116.0,
+   "spread_home_price": -104.0,
+   "total": 234.5,
+   "under_price": -105.0
   },
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910117": {
   "away_pts": 103.0,
@@ -8487,7 +8487,7 @@
   "home_pts": 114.4,
   "home_win": 0.8619,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910118": {
   "away_pts": 108.2,
@@ -8499,7 +8499,7 @@
   "home_pts": 108.1,
   "home_win": 0.4941,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910119": {
   "away_pts": 108.8,
@@ -8511,7 +8511,7 @@
   "home_pts": 114.0,
   "home_win": 0.695,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910120": {
   "away_pts": 115.4,
@@ -8523,7 +8523,7 @@
   "home_pts": 116.5,
   "home_win": 0.5442,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910121": {
   "away_pts": 109.9,
@@ -8535,7 +8535,7 @@
   "home_pts": 115.6,
   "home_win": 0.7121,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910122": {
   "away_pts": 114.5,
@@ -8547,7 +8547,7 @@
   "home_pts": 109.7,
   "home_win": 0.3191,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910123": {
   "away_pts": 113.5,
@@ -8559,7 +8559,7 @@
   "home_pts": 105.7,
   "home_win": 0.2249,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910124": {
   "away_pts": 115.0,
@@ -8571,7 +8571,7 @@
   "home_pts": 116.2,
   "home_win": 0.5452,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910125": {
   "away_pts": 112.8,
@@ -8583,7 +8583,7 @@
   "home_pts": 116.0,
   "home_win": 0.6229,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910126": {
   "away_pts": 113.3,
@@ -8595,7 +8595,7 @@
   "home_pts": 108.9,
   "home_win": 0.3329,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910127": {
   "away_pts": 104.5,
@@ -8607,7 +8607,7 @@
   "home_pts": 118.7,
   "home_win": 0.9105,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910128": {
   "away_pts": 109.8,
@@ -8619,7 +8619,7 @@
   "home_pts": 125.2,
   "home_win": 0.9262,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910129": {
   "away_pts": 112.3,
@@ -8631,7 +8631,7 @@
   "home_pts": 115.5,
   "home_win": 0.6232,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910130": {
   "away_pts": 111.5,
@@ -8643,7 +8643,7 @@
   "home_pts": 114.4,
   "home_win": 0.6123,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910131": {
   "away_pts": 112.2,
@@ -8655,7 +8655,7 @@
   "home_pts": 109.3,
   "home_win": 0.3859,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401910132": {
   "away_pts": 112.6,
@@ -8667,7 +8667,7 @@
   "home_pts": 116.3,
   "home_win": 0.6427,
   "line": null,
-  "made_at": "2026-12-15T16:49Z"
+  "made_at": "2026-12-15T20:17Z"
  },
  "401937079": {
   "away_pts": 108.0,
