@@ -1,15 +1,21 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
-401910145,2026-12-19,6:00 PM ET,Portland Trail Blazers,Charlotte Hornets,,,
-401910146,2026-12-19,7:00 PM ET,Orlando Magic,Atlanta Hawks,,,
-401910147,2026-12-19,8:00 PM ET,Chicago Bulls,Dallas Mavericks,,,
-401910148,2026-12-19,9:00 PM ET,Los Angeles Lakers,Denver Nuggets,,-6.5,232.5
-401910149,2026-12-20,3:00 PM ET,Washington Wizards,Brooklyn Nets,,,
-401910150,2026-12-20,3:30 PM ET,Houston Rockets,Toronto Raptors,,7.5,221.5
-401910151,2026-12-20,4:00 PM ET,Phoenix Suns,Memphis Grizzlies,,-4.5,222.5
-401910152,2026-12-20,6:00 PM ET,Utah Jazz,Cleveland Cavaliers,,-8.5,237.5
+401910149,2026-12-20,3:00 PM ET,Washington Wizards,Brooklyn Nets,,-3.5,223.5
+401910150,2026-12-20,3:30 PM ET,Houston Rockets,Toronto Raptors,,7.5,223.5
+401910151,2026-12-20,4:00 PM ET,Phoenix Suns,Memphis Grizzlies,,-4.5,221.5
+401910152,2026-12-20,6:00 PM ET,Utah Jazz,Cleveland Cavaliers,,-7.5,238.5
 401910153,2026-12-20,6:00 PM ET,Sacramento Kings,Miami Heat,,-13.5,233.5
-401910154,2026-12-20,7:00 PM ET,Oklahoma City Thunder,Atlanta Hawks,,,
-401910155,2026-12-20,7:00 PM ET,San Antonio Spurs,New Orleans Pelicans,,,
-401910156,2026-12-20,8:00 PM ET,Detroit Pistons,Boston Celtics,,,
-401910157,2026-12-20,8:00 PM ET,Golden State Warriors,Milwaukee Bucks,,,
-401910158,2026-12-20,10:00 PM ET,Indiana Pacers,LA Clippers,,,
+401910154,2026-12-20,7:00 PM ET,Oklahoma City Thunder,Atlanta Hawks,,1.5,224.5
+401910155,2026-12-20,7:00 PM ET,San Antonio Spurs,New Orleans Pelicans,,10.5,225.5
+401910156,2026-12-20,8:00 PM ET,Detroit Pistons,Boston Celtics,,-6.5,213.5
+401910157,2026-12-20,8:00 PM ET,Golden State Warriors,Milwaukee Bucks,,5.5,231.5
+401910158,2026-12-20,10:00 PM ET,Indiana Pacers,LA Clippers,,4.5,223.5
+401910159,2026-12-21,7:00 PM ET,Philadelphia 76ers,Charlotte Hornets,,,
+401910160,2026-12-21,7:00 PM ET,New York Knicks,Cleveland Cavaliers,,,
+401910161,2026-12-21,7:00 PM ET,Sacramento Kings,Orlando Magic,,,
+401910162,2026-12-21,7:30 PM ET,Portland Trail Blazers,Brooklyn Nets,,,
+401910163,2026-12-21,7:30 PM ET,Chicago Bulls,Miami Heat,,,
+401910164,2026-12-21,8:00 PM ET,Phoenix Suns,Minnesota Timberwolves,,,
+401910165,2026-12-21,8:00 PM ET,Memphis Grizzlies,New Orleans Pelicans,,,
+401910166,2026-12-21,8:00 PM ET,Milwaukee Bucks,San Antonio Spurs,,,
+401910167,2026-12-21,10:00 PM ET,Indiana Pacers,Los Angeles Lakers,,,
+401910168,2026-12-21,10:30 PM ET,Denver Nuggets,LA Clippers,,,
