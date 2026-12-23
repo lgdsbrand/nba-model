@@ -10,7 +10,7 @@
   "home_pts": 105.7,
   "home_win": 0.38,
   "line": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "ml_away": -158.0,
    "ml_home": 133.0,
    "open_ml_away": 100.0,
@@ -24,7 +24,7 @@
    "total": 214.5,
    "under_price": -106.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401909098": {
   "away_pts": 110.6,
@@ -37,7 +37,7 @@
   "home_pts": 116.5,
   "home_win": 0.7149,
   "line": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "ml_away": 191.0,
    "ml_home": -231.0,
    "open_ml_away": 164.0,
@@ -51,7 +51,7 @@
    "total": 226.5,
    "under_price": -110.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401909099": {
   "away_pts": 107.5,
@@ -64,7 +64,7 @@
   "home_pts": 116.9,
   "home_win": 0.8179,
   "line": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "ml_away": 248.0,
    "ml_home": -305.0,
    "open_ml_away": 100.0,
@@ -78,7 +78,7 @@
    "total": 226.5,
    "under_price": -106.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401909100": {
   "away_pts": 113.2,
@@ -91,7 +91,7 @@
   "home_pts": 116.4,
   "home_win": 0.6256,
   "line": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "ml_away": 137.0,
    "ml_home": -163.0,
    "open_ml_away": -170.0,
@@ -105,7 +105,7 @@
    "total": 226.5,
    "under_price": -110.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401909101": {
   "away_pts": 117.3,
@@ -118,7 +118,7 @@
   "home_pts": 114.8,
   "home_win": 0.4016,
   "line": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "ml_away": -115.0,
    "ml_home": -103.0,
    "open_ml_away": -135.0,
@@ -132,7 +132,7 @@
    "total": 234.5,
    "under_price": -105.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401909277": {
   "away_pts": 115.8,
@@ -10100,7 +10100,7 @@
  "401910172": {
   "away_pts": 112.9,
   "away_win": 0.5531,
-  "book_home_win": 0.5251600704739805,
+  "book_home_win": 0.5623711526637492,
   "fair_ml_away": -124,
   "fair_ml_home": 124,
   "fair_spread": 1.4,
@@ -10108,26 +10108,26 @@
   "home_pts": 111.5,
   "home_win": 0.4469,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": 102.0,
-   "ml_home": -121.0,
+   "book": "DraftKings",
+   "ml_away": 119.0,
+   "ml_home": -142.0,
    "open_ml_away": 102.0,
    "open_ml_home": -120.0,
    "open_spread": -1.5,
    "open_total": 217.5,
-   "over_price": -113.0,
-   "spread": -1.5,
-   "spread_away_price": -109.0,
-   "spread_home_price": -111.0,
+   "over_price": -107.0,
+   "spread": -2.5,
+   "spread_away_price": -111.0,
+   "spread_home_price": -109.0,
    "total": 219.5,
-   "under_price": -107.0
+   "under_price": -113.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910173": {
   "away_pts": 105.5,
   "away_win": 0.2939,
-  "book_home_win": 0.5731497418244406,
+  "book_home_win": 0.5996387718242023,
   "fair_ml_away": 240,
   "fair_ml_home": -240,
   "fair_spread": -5.6,
@@ -10135,26 +10135,26 @@
   "home_pts": 111.0,
   "home_win": 0.7061,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": 125.0,
-   "ml_home": -148.0,
+   "book": "DraftKings",
+   "ml_away": 140.0,
+   "ml_home": -166.0,
    "open_ml_away": 110.0,
    "open_ml_home": -130.0,
    "open_spread": -2.5,
    "open_total": 206.5,
-   "over_price": -107.0,
-   "spread": -2.5,
-   "spread_away_price": -103.0,
-   "spread_home_price": -118.0,
-   "total": 208.5,
-   "under_price": -113.0
+   "over_price": -115.0,
+   "spread": -3.5,
+   "spread_away_price": -107.0,
+   "spread_home_price": -113.0,
+   "total": 207.5,
+   "under_price": -105.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910174": {
   "away_pts": 115.0,
   "away_win": 0.5845,
-  "book_home_win": 0.26841424196999397,
+  "book_home_win": 0.25964745116722243,
   "fair_ml_away": -141,
   "fair_ml_home": 141,
   "fair_spread": 2.2,
@@ -10162,26 +10162,26 @@
   "home_pts": 112.8,
   "home_win": 0.4155,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": -319.0,
-   "ml_home": 258.0,
+   "book": "DraftKings",
+   "ml_away": -336.0,
+   "ml_home": 270.0,
    "open_ml_away": -319.0,
    "open_ml_home": 258.0,
    "open_spread": 7.5,
    "open_total": 227.5,
    "over_price": -110.0,
-   "spread": 7.5,
-   "spread_away_price": -110.0,
-   "spread_home_price": -109.0,
-   "total": 227.5,
+   "spread": 8.5,
+   "spread_away_price": -112.0,
+   "spread_home_price": -108.0,
+   "total": 224.5,
    "under_price": -110.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910175": {
   "away_pts": 106.2,
   "away_win": 0.2101,
-  "book_home_win": 0.7734219034326802,
+  "book_home_win": 0.7902024937209804,
   "fair_ml_away": 376,
   "fair_ml_home": -376,
   "fair_spread": -8.3,
@@ -10189,26 +10189,26 @@
   "home_pts": 114.5,
   "home_win": 0.7899,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": 324.0,
-   "ml_home": -413.0,
+   "book": "DraftKings",
+   "ml_away": 358.0,
+   "ml_home": -463.0,
    "open_ml_away": 324.0,
    "open_ml_home": -413.0,
    "open_spread": -9.5,
    "open_total": 217.5,
-   "over_price": -115.0,
-   "spread": -9.5,
-   "spread_away_price": -106.0,
-   "spread_home_price": -114.0,
-   "total": 216.5,
-   "under_price": -105.0
+   "over_price": -114.0,
+   "spread": -10.5,
+   "spread_away_price": -116.0,
+   "spread_home_price": -104.0,
+   "total": 215.5,
+   "under_price": -106.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910176": {
   "away_pts": 113.7,
   "away_win": 0.7751,
-  "book_home_win": 0.19297854969197656,
+  "book_home_win": 0.19065604926985347,
   "fair_ml_away": -345,
   "fair_ml_home": 345,
   "fair_spread": 7.8,
@@ -10216,26 +10216,26 @@
   "home_pts": 105.9,
   "home_win": 0.2249,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": -524.0,
-   "ml_home": 398.0,
+   "book": "DraftKings",
+   "ml_away": -534.0,
+   "ml_home": 404.0,
    "open_ml_away": -569.0,
    "open_ml_home": 426.0,
    "open_spread": 11.5,
    "open_total": 218.5,
-   "over_price": -110.0,
+   "over_price": -109.0,
    "spread": 11.5,
-   "spread_away_price": -106.0,
-   "spread_home_price": -114.0,
-   "total": 216.5,
-   "under_price": -110.0
+   "spread_away_price": -107.0,
+   "spread_home_price": -113.0,
+   "total": 215.5,
+   "under_price": -111.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910177": {
   "away_pts": 113.3,
   "away_win": 0.2307,
-  "book_home_win": 0.7389112660090206,
+  "book_home_win": 0.7445758236712202,
   "fair_ml_away": 333,
   "fair_ml_home": -333,
   "fair_spread": -7.6,
@@ -10243,26 +10243,26 @@
   "home_pts": 120.9,
   "home_win": 0.7693,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": 268.0,
-   "ml_home": -333.0,
+   "book": "DraftKings",
+   "ml_away": 276.0,
+   "ml_home": -345.0,
    "open_ml_away": 268.0,
    "open_ml_home": -333.0,
    "open_spread": -8.5,
    "open_total": 236.5,
-   "over_price": -108.0,
+   "over_price": -112.0,
    "spread": -8.5,
-   "spread_away_price": -106.0,
-   "spread_home_price": -114.0,
-   "total": 237.5,
-   "under_price": -112.0
+   "spread_away_price": -105.0,
+   "spread_home_price": -115.0,
+   "total": 236.5,
+   "under_price": -108.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910178": {
   "away_pts": 107.3,
   "away_win": 0.1894,
-  "book_home_win": 0.723075235797324,
+  "book_home_win": 0.6797752808988764,
   "fair_ml_away": 428,
   "fair_ml_home": -428,
   "fair_spread": -9.1,
@@ -10270,26 +10270,26 @@
   "home_pts": 116.4,
   "home_win": 0.8106,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": 247.0,
-   "ml_home": -304.0,
+   "book": "DraftKings",
+   "ml_away": 200.0,
+   "ml_home": -242.0,
    "open_ml_away": 235.0,
    "open_ml_home": -289.0,
    "open_spread": -8.5,
    "open_total": 221.5,
-   "over_price": -110.0,
-   "spread": -8.5,
-   "spread_away_price": -115.0,
-   "spread_home_price": -105.0,
+   "over_price": -112.0,
+   "spread": -6.5,
+   "spread_away_price": -116.0,
+   "spread_home_price": -104.0,
    "total": 223.5,
-   "under_price": -110.0
+   "under_price": -108.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910179": {
   "away_pts": 115.7,
   "away_win": 0.7545,
-  "book_home_win": 0.3245002503562763,
+  "book_home_win": 0.34172236669603906,
   "fair_ml_away": -307,
   "fair_ml_home": 307,
   "fair_spread": 7.1,
@@ -10297,26 +10297,26 @@
   "home_pts": 108.6,
   "home_win": 0.2455,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": -237.0,
-   "ml_home": 196.0,
+   "book": "DraftKings",
+   "ml_away": -218.0,
+   "ml_home": 181.0,
    "open_ml_away": -180.0,
    "open_ml_home": 151.0,
    "open_spread": 4.5,
    "open_total": 226.5,
-   "over_price": -110.0,
-   "spread": 6.5,
-   "spread_away_price": -107.0,
-   "spread_home_price": -113.0,
-   "total": 224.5,
-   "under_price": -110.0
+   "over_price": -107.0,
+   "spread": 5.5,
+   "spread_away_price": -112.0,
+   "spread_home_price": -108.0,
+   "total": 225.5,
+   "under_price": -113.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910180": {
   "away_pts": 107.8,
   "away_win": 0.2725,
-  "book_home_win": 0.6968889481047232,
+  "book_home_win": 0.697108003817269,
   "fair_ml_away": 267,
   "fair_ml_home": -267,
   "fair_spread": -6.2,
@@ -10324,26 +10324,26 @@
   "home_pts": 114.0,
   "home_win": 0.7275,
   "line": {
-   "book": "Draft Kings",
+   "book": "DraftKings",
    "ml_away": 217.0,
-   "ml_home": -264.0,
+   "ml_home": -265.0,
    "open_ml_away": 217.0,
    "open_ml_home": -264.0,
    "open_spread": -6.5,
    "open_total": 217.5,
    "over_price": -110.0,
-   "spread": -7.5,
-   "spread_away_price": -117.0,
-   "spread_home_price": -103.0,
-   "total": 216.5,
-   "under_price": -109.0
+   "spread": -6.5,
+   "spread_away_price": -104.0,
+   "spread_home_price": -116.0,
+   "total": 217.5,
+   "under_price": -110.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910181": {
   "away_pts": 121.4,
   "away_win": 0.8544,
-  "book_home_win": 0.21440957305547312,
+  "book_home_win": 0.20930964861911203,
   "fair_ml_away": -587,
   "fair_ml_home": 587,
   "fair_spread": 11.0,
@@ -10351,26 +10351,26 @@
   "home_pts": 110.4,
   "home_win": 0.1456,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": -449.0,
-   "ml_home": 348.0,
+   "book": "DraftKings",
+   "ml_away": -465.0,
+   "ml_home": 359.0,
    "open_ml_away": -503.0,
    "open_ml_home": 384.0,
    "open_spread": 10.5,
    "open_total": 230.5,
    "over_price": -110.0,
-   "spread": 10.5,
-   "spread_away_price": -108.0,
-   "spread_home_price": -112.0,
-   "total": 228.5,
+   "spread": 11.5,
+   "spread_away_price": -105.0,
+   "spread_home_price": -116.0,
+   "total": 227.5,
    "under_price": -110.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910182": {
   "away_pts": 115.9,
   "away_win": 0.7272,
-  "book_home_win": 0.5087854162090929,
+  "book_home_win": 0.4505024835393324,
   "fair_ml_away": -267,
   "fair_ml_home": 267,
   "fair_spread": 6.2,
@@ -10378,26 +10378,26 @@
   "home_pts": 109.7,
   "home_win": 0.2728,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": -105.0,
-   "ml_home": -113.0,
+   "book": "DraftKings",
+   "ml_away": -134.0,
+   "ml_home": 113.0,
    "open_ml_away": -105.0,
    "open_ml_home": -113.0,
    "open_spread": -1.5,
    "open_total": 225.5,
-   "over_price": -110.0,
-   "spread": -1.5,
-   "spread_away_price": -117.0,
-   "spread_home_price": -103.0,
+   "over_price": -106.0,
+   "spread": 2.5,
+   "spread_away_price": -104.0,
+   "spread_home_price": -116.0,
    "total": 226.5,
-   "under_price": -110.0
+   "under_price": -114.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910183": {
   "away_pts": 113.7,
   "away_win": 0.4105,
-  "book_home_win": 0.5731497418244406,
+  "book_home_win": 0.551441114716549,
   "fair_ml_away": 144,
   "fair_ml_home": -144,
   "fair_spread": -2.3,
@@ -10405,26 +10405,26 @@
   "home_pts": 116.0,
   "home_win": 0.5895,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": 125.0,
-   "ml_home": -148.0,
+   "book": "DraftKings",
+   "ml_away": 114.0,
+   "ml_home": -135.0,
    "open_ml_away": 119.0,
    "open_ml_home": -141.0,
    "open_spread": -2.5,
    "open_total": 224.5,
-   "over_price": null,
-   "spread": -3.5,
-   "spread_away_price": -115.0,
-   "spread_home_price": -105.0,
-   "total": 225.5,
-   "under_price": -107.0
+   "over_price": -110.0,
+   "spread": -2.5,
+   "spread_away_price": -111.0,
+   "spread_home_price": -109.0,
+   "total": 224.5,
+   "under_price": -110.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910184": {
   "away_pts": 111.5,
   "away_win": 0.2958,
-  "book_home_win": 0.6233894945490586,
+  "book_home_win": 0.5986359658387905,
   "fair_ml_away": 238,
   "fair_ml_home": -238,
   "fair_spread": -5.5,
@@ -10432,26 +10432,26 @@
   "home_pts": 117.0,
   "home_win": 0.7042,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": 155.0,
-   "ml_home": -185.0,
+   "book": "DraftKings",
+   "ml_away": 139.0,
+   "ml_home": -166.0,
    "open_ml_away": 138.0,
    "open_ml_home": -164.0,
    "open_spread": -4.5,
    "open_total": 236.5,
-   "over_price": -110.0,
-   "spread": -4.5,
-   "spread_away_price": -105.0,
-   "spread_home_price": -115.0,
-   "total": 233.5,
-   "under_price": -110.0
+   "over_price": -108.0,
+   "spread": -3.5,
+   "spread_away_price": -109.0,
+   "spread_home_price": -111.0,
+   "total": 234.5,
+   "under_price": -112.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910185": {
   "away_pts": 120.5,
   "away_win": 0.8783,
-  "book_home_win": 0.33587659645048934,
+  "book_home_win": 0.28101419935727734,
   "fair_ml_away": -722,
   "fair_ml_home": 722,
   "fair_spread": 12.2,
@@ -10459,26 +10459,26 @@
   "home_pts": 108.2,
   "home_win": 0.1217,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": -224.0,
-   "ml_home": 186.0,
+   "book": "DraftKings",
+   "ml_away": -297.0,
+   "ml_home": 242.0,
    "open_ml_away": -213.0,
    "open_ml_home": 177.0,
    "open_spread": 5.5,
    "open_total": 223.5,
-   "over_price": -110.0,
-   "spread": 5.5,
-   "spread_away_price": -110.0,
-   "spread_home_price": -110.0,
-   "total": 226.5,
-   "under_price": -110.0
+   "over_price": -112.0,
+   "spread": 7.5,
+   "spread_away_price": -115.0,
+   "spread_home_price": -105.0,
+   "total": 227.5,
+   "under_price": -108.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401910186": {
   "away_pts": 116.7,
   "away_win": 0.7033,
-  "book_home_win": 0.3952569169960474,
+  "book_home_win": 0.390291151501339,
   "fair_ml_away": -237,
   "fair_ml_home": 237,
   "fair_spread": 5.5,
@@ -10486,21 +10486,21 @@
   "home_pts": 111.2,
   "home_win": 0.2967,
   "line": {
-   "book": "Draft Kings",
-   "ml_away": -170.0,
-   "ml_home": 143.0,
+   "book": "DraftKings",
+   "ml_away": -174.0,
+   "ml_home": 146.0,
    "open_ml_away": -170.0,
    "open_ml_home": 143.0,
    "open_spread": 4.5,
    "open_total": 225.5,
-   "over_price": -110.0,
+   "over_price": -108.0,
    "spread": 4.5,
-   "spread_away_price": -115.0,
-   "spread_home_price": -105.0,
-   "total": 225.5,
-   "under_price": -110.0
+   "spread_away_price": -108.0,
+   "spread_home_price": -112.0,
+   "total": 229.5,
+   "under_price": -112.0
   },
-  "made_at": "2026-12-23T07:12Z"
+  "made_at": "2026-12-23T19:55Z"
  },
  "401937079": {
   "away_pts": 108.0,
