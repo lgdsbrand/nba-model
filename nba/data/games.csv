@@ -1,12 +1,12 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
-401910187,2026-12-26,1:00 PM ET,Portland Trail Blazers,Washington Wizards,,5.5,223.5
-401910188,2026-12-26,3:30 PM ET,Charlotte Hornets,Atlanta Hawks,,-5.5,215.5
-401910189,2026-12-26,5:00 PM ET,Indiana Pacers,Utah Jazz,,3.5,232.5
-401910190,2026-12-26,6:00 PM ET,New Orleans Pelicans,Brooklyn Nets,,-2.5,225.5
+401910187,2026-12-26,1:00 PM ET,Portland Trail Blazers,Washington Wizards,,,
+401910188,2026-12-26,3:30 PM ET,Charlotte Hornets,Atlanta Hawks,,-5.5,211.5
+401910189,2026-12-26,5:00 PM ET,Indiana Pacers,Utah Jazz,,2.5,232.5
+401910190,2026-12-26,6:00 PM ET,New Orleans Pelicans,Brooklyn Nets,,-2.5,223.5
 401910191,2026-12-26,7:00 PM ET,Toronto Raptors,Orlando Magic,,-3.5,215.5
-401910192,2026-12-26,8:00 PM ET,Detroit Pistons,Chicago Bulls,,3.5,227.5
-401910193,2026-12-26,8:00 PM ET,Phoenix Suns,Dallas Mavericks,,-3.5,222.5
-401910194,2026-12-26,10:30 PM ET,Memphis Grizzlies,LA Clippers,,8.5,220.5
+401910192,2026-12-26,8:00 PM ET,Detroit Pistons,Chicago Bulls,,4.5,225.5
+401910193,2026-12-26,8:00 PM ET,Phoenix Suns,Dallas Mavericks,,-2.5,220.5
+401910194,2026-12-26,10:30 PM ET,Memphis Grizzlies,LA Clippers,,9.5,221.5
 401910195,2026-12-27,3:30 PM ET,Oklahoma City Thunder,Houston Rockets,,,
 401910196,2026-12-27,6:00 PM ET,Washington Wizards,Cleveland Cavaliers,,,
 401910197,2026-12-27,6:00 PM ET,Charlotte Hornets,Miami Heat,,,
