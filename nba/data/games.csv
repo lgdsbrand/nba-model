@@ -1,16 +1,16 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
 401910187,2026-12-26,1:00 PM ET,Portland Trail Blazers,Washington Wizards,,,
 401910188,2026-12-26,3:30 PM ET,Charlotte Hornets,Atlanta Hawks,,,
-401910189,2026-12-26,5:00 PM ET,Indiana Pacers,Utah Jazz,,2.5,232.5
-401910190,2026-12-26,6:00 PM ET,New Orleans Pelicans,Brooklyn Nets,,-1.5,222.5
-401910191,2026-12-26,7:00 PM ET,Toronto Raptors,Orlando Magic,,-3.5,216.5
+401910189,2026-12-26,5:00 PM ET,Indiana Pacers,Utah Jazz,,,
+401910190,2026-12-26,6:00 PM ET,New Orleans Pelicans,Brooklyn Nets,,,
+401910191,2026-12-26,7:00 PM ET,Toronto Raptors,Orlando Magic,,,
 401910192,2026-12-26,8:00 PM ET,Detroit Pistons,Chicago Bulls,,4.5,225.5
 401910193,2026-12-26,8:00 PM ET,Phoenix Suns,Dallas Mavericks,,-2.5,220.5
 401910194,2026-12-26,10:30 PM ET,Memphis Grizzlies,LA Clippers,,9.5,221.5
-401910195,2026-12-27,3:30 PM ET,Oklahoma City Thunder,Houston Rockets,,,
-401910196,2026-12-27,6:00 PM ET,Washington Wizards,Cleveland Cavaliers,,,
+401910195,2026-12-27,3:30 PM ET,Oklahoma City Thunder,Houston Rockets,,-13.5,216.5
+401910196,2026-12-27,6:00 PM ET,Washington Wizards,Cleveland Cavaliers,,-11.5,228.5
 401910197,2026-12-27,6:00 PM ET,Charlotte Hornets,Miami Heat,,,
-401910198,2026-12-27,6:00 PM ET,Brooklyn Nets,New York Knicks,,,
+401910198,2026-12-27,6:00 PM ET,Brooklyn Nets,New York Knicks,,-10.5,214.5
 401910199,2026-12-27,6:00 PM ET,Milwaukee Bucks,Orlando Magic,,,
 401910200,2026-12-27,6:00 PM ET,Utah Jazz,Sacramento Kings,,,
 401910201,2026-12-27,7:00 PM ET,Portland Trail Blazers,Detroit Pistons,,,
