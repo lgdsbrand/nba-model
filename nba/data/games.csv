@@ -5,12 +5,12 @@ GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
 401910214,2026-12-29,8:00 PM ET,Miami Heat,Dallas Mavericks,,,
 401910215,2026-12-29,8:00 PM ET,San Antonio Spurs,Memphis Grizzlies,,,
 401910216,2026-12-29,8:00 PM ET,Milwaukee Bucks,Oklahoma City Thunder,,,
-401910217,2026-12-29,10:00 PM ET,Brooklyn Nets,Portland Trail Blazers,,-9.5,223.5
-401910218,2026-12-29,10:00 PM ET,Philadelphia 76ers,Sacramento Kings,,8.5,227.5
-401910219,2026-12-29,10:30 PM ET,Houston Rockets,Los Angeles Lakers,,2.5,224.5
+401910217,2026-12-29,10:00 PM ET,Brooklyn Nets,Portland Trail Blazers,,,
+401910218,2026-12-29,10:00 PM ET,Philadelphia 76ers,Sacramento Kings,,,
+401910219,2026-12-29,10:30 PM ET,Houston Rockets,Los Angeles Lakers,,1.5,225.5
 401910220,2026-12-30,7:00 PM ET,New Orleans Pelicans,Detroit Pistons,,-9.5,220.5
-401910221,2026-12-30,7:30 PM ET,Washington Wizards,Toronto Raptors,,,
-401910222,2026-12-30,8:00 PM ET,Boston Celtics,Chicago Bulls,,,
+401910221,2026-12-30,7:30 PM ET,Washington Wizards,Toronto Raptors,,-8.5,220.5
+401910222,2026-12-30,8:00 PM ET,Boston Celtics,Chicago Bulls,,11.5,225.5
 401910223,2026-12-30,9:00 PM ET,Philadelphia 76ers,Phoenix Suns,,,
-401910224,2026-12-30,9:00 PM ET,New York Knicks,Utah Jazz,,,
+401910224,2026-12-30,9:00 PM ET,New York Knicks,Utah Jazz,,4.5,226.5
 401910225,2026-12-30,10:00 PM ET,Houston Rockets,Golden State Warriors,,,
