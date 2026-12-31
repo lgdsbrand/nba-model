@@ -3,9 +3,9 @@ GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
 401910227,2026-12-31,3:00 PM ET,Milwaukee Bucks,Atlanta Hawks,,,
 401910228,2026-12-31,3:00 PM ET,LA Clippers,Cleveland Cavaliers,,,
 401910229,2026-12-31,3:00 PM ET,Orlando Magic,Indiana Pacers,,,
-401910230,2026-12-31,4:00 PM ET,Denver Nuggets,Minnesota Timberwolves,,2.5,229.5
-401910231,2026-12-31,6:00 PM ET,Brooklyn Nets,Sacramento Kings,,4.5,224.5
-401910232,2026-12-31,8:00 PM ET,Los Angeles Lakers,New Orleans Pelicans,,10.5,225.5
+401910230,2026-12-31,4:00 PM ET,Denver Nuggets,Minnesota Timberwolves,,,
+401910231,2026-12-31,6:00 PM ET,Brooklyn Nets,Sacramento Kings,,,
+401910232,2026-12-31,8:00 PM ET,Los Angeles Lakers,New Orleans Pelicans,,10.5,226.5
 401910233,2026-12-31,8:00 PM ET,Miami Heat,Oklahoma City Thunder,,-2.5,226.5
 401910234,2026-12-31,9:00 PM ET,New York Knicks,Phoenix Suns,,-1.5,212.5
 401910235,2027-01-01,5:00 PM ET,San Antonio Spurs,Washington Wizards,,,
