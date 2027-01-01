@@ -5,12 +5,12 @@ GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
 401910229,2026-12-31,3:00 PM ET,Orlando Magic,Indiana Pacers,,,
 401910230,2026-12-31,4:00 PM ET,Denver Nuggets,Minnesota Timberwolves,,,
 401910231,2026-12-31,6:00 PM ET,Brooklyn Nets,Sacramento Kings,,,
-401910232,2026-12-31,8:00 PM ET,Los Angeles Lakers,New Orleans Pelicans,,10.5,226.5
-401910233,2026-12-31,8:00 PM ET,Miami Heat,Oklahoma City Thunder,,-2.5,226.5
-401910234,2026-12-31,9:00 PM ET,New York Knicks,Phoenix Suns,,-1.5,212.5
+401910232,2026-12-31,8:00 PM ET,Los Angeles Lakers,New Orleans Pelicans,,,
+401910233,2026-12-31,8:00 PM ET,Miami Heat,Oklahoma City Thunder,,,
+401910234,2026-12-31,9:00 PM ET,New York Knicks,Phoenix Suns,,1.5,215.5
 401910235,2027-01-01,5:00 PM ET,San Antonio Spurs,Washington Wizards,,,
 401910236,2027-01-01,7:30 PM ET,Orlando Magic,Detroit Pistons,,,
 401910237,2027-01-01,7:30 PM ET,LA Clippers,Toronto Raptors,,,
 401910238,2027-01-01,8:00 PM ET,Philadelphia 76ers,Milwaukee Bucks,,,
-401910239,2027-01-01,8:30 PM ET,Dallas Mavericks,Houston Rockets,,,
-401910240,2027-01-01,9:30 PM ET,Boston Celtics,Utah Jazz,,,
+401910239,2027-01-01,8:30 PM ET,Dallas Mavericks,Houston Rockets,,-16.5,220.5
+401910240,2027-01-01,9:30 PM ET,Boston Celtics,Utah Jazz,,7.5,223.5
