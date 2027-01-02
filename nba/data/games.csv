@@ -1,14 +1,14 @@
 GameID,Date,Time,Away,Home,Label,Spread (Home = -),Total
-401910241,2027-01-02,1:00 PM ET,Cleveland Cavaliers,Charlotte Hornets,,3.5,217.5
-401910242,2027-01-02,5:00 PM ET,New York Knicks,Denver Nuggets,,-4.5,225.5
+401910241,2027-01-02,1:00 PM ET,Cleveland Cavaliers,Charlotte Hornets,,,
+401910242,2027-01-02,5:00 PM ET,New York Knicks,Denver Nuggets,,-3.5,225.5
 401910243,2027-01-02,7:00 PM ET,Minnesota Timberwolves,Indiana Pacers,,2.5,227.5
 401910244,2027-01-02,7:00 PM ET,Miami Heat,New Orleans Pelicans,,6.5,231.5
-401910245,2027-01-02,7:30 PM ET,Dallas Mavericks,Atlanta Hawks,,-6.5,224.5
-401910246,2027-01-02,8:00 PM ET,Los Angeles Lakers,Chicago Bulls,,7.5,233.5
-401910247,2027-01-02,8:00 PM ET,Utah Jazz,Oklahoma City Thunder,,-11.5,230.5
-401910248,2027-01-02,8:30 PM ET,Brooklyn Nets,Golden State Warriors,,-8.5,226.5
-401910249,2027-01-02,9:00 PM ET,Sacramento Kings,Phoenix Suns,,-13.5,225.5
-401910250,2027-01-02,10:00 PM ET,Boston Celtics,Portland Trail Blazers,,1.5,221.5
+401910245,2027-01-02,7:30 PM ET,Dallas Mavericks,Atlanta Hawks,,-5.5,224.5
+401910246,2027-01-02,8:00 PM ET,Los Angeles Lakers,Chicago Bulls,,8.5,230.5
+401910247,2027-01-02,8:00 PM ET,Utah Jazz,Oklahoma City Thunder,,-11.5,227.5
+401910248,2027-01-02,8:30 PM ET,Brooklyn Nets,Golden State Warriors,,-7.5,227.5
+401910249,2027-01-02,9:00 PM ET,Sacramento Kings,Phoenix Suns,,-12.5,225.5
+401910250,2027-01-02,10:00 PM ET,Boston Celtics,Portland Trail Blazers,,1.5,223.5
 401910251,2027-01-03,5:00 PM ET,Detroit Pistons,Denver Nuggets,,,
 401910252,2027-01-03,5:30 PM ET,Charlotte Hornets,Milwaukee Bucks,,,
 401910253,2027-01-03,6:00 PM ET,Memphis Grizzlies,Orlando Magic,,,
